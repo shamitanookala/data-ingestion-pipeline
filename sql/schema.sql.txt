@@ -1,0 +1,19 @@
+-- Final cleaned data table
+CREATE TABLE final_table (
+    order_id INTEGER,
+    customer_id TEXT,
+    email TEXT,
+    quantity INTEGER,
+    unit_price REAL,
+    order_date TIMESTAMP,
+    ship_date TIMESTAMP,
+    ingested_at TIMESTAMP
+);
+
+-- Rejected / bad records table
+CREATE TABLE rejected_records (
+    order_id TEXT,
+    raw_row TEXT,
+    rejection_reason TEXT,
+    rejected_at TIMESTAMP
+);
